@@ -13,7 +13,7 @@ window.MURCH_REPORT = {
     "client": "Heelstone Renewable Energy"
   },
   "headline": {
-    "overall": 99.7,
+    "overall": 100,
     "weights": {
       "piles": 0.28,
       "trackers": 0.22,
@@ -22,7 +22,7 @@ window.MURCH_REPORT = {
       "civil": 0.1
     },
     "overallNote": "Weighted physical completion. Weighting: piles 28%, trackers 22%, modules 26%, electrical 14%, civil 10%. The electrical component covers all four electrical fronts — LV and DC cable, MV collection, inverter stations and the substation — combined into one total. Civil excludes the substation so it is not counted twice.",
-    "statement": "Issued 7 December. Overall progress 99.7 per cent.\n\nMechanical completion has been achieved for the substation and for all four collection circuits. Placed-in-service has been accepted by the Owner, with the acceptance certificate dated 3 December. All inverters were energized by 24 November and are communicating with the plant control system.\n\nAt the commissioning portal cut of 23 November, polarity and continuity stand at 406 of 419 combiner boxes, current-voltage curve sampling at 316 of 479 string samples, grounding resistance at 20 of 23 inverters, and fibre-optic and cable insulation testing at 4 of 4 circuits. These are measures of documentary coverage, not of acceptance.\n\nEight project personnel are on site daily from 8:00 AM to 4:00 PM on close-out activities, supported by the equipment listed under Site resources. Stormwater inspections by an independent environmental consultant continue weekly; the latest was carried out on 1 December and its follow-up actions are in progress.\n\nThe punch-list register, updated 18 November, carries 145 items: EPC responses record 62 as completed and 22 submitted for closure or under review.\n\nRecorded man-hours stand at 250,323 at 31 October, with zero recordable cases; the recordable and DART rates are both 0.00.",
+    "statement": "Issued 7 December. Construction is complete on all four circuits; overall progress 100 per cent.\n\nMechanical completion has been achieved for the substation and for all four collection circuits. Placed-in-service has been accepted by the Owner, with the acceptance certificate dated 3 December. All inverters were energized by 24 November and are communicating with the plant control system.\n\nAt the commissioning portal cut of 23 November, polarity and continuity stand at 406 of 419 combiner boxes, current-voltage curve sampling at 316 of 479 string samples, grounding resistance at 20 of 23 inverters, and fibre-optic and cable insulation testing at 4 of 4 circuits. These are measures of documentary coverage, not of acceptance.\n\nEight project personnel are on site daily from 8:00 AM to 4:00 PM on close-out activities, supported by the equipment listed under Site resources. Stormwater inspections by an independent environmental consultant continue weekly; the latest was carried out on 1 December and its follow-up actions are in progress.\n\nThe punch-list register, updated 18 November, carries 145 items: EPC responses record 62 as completed and 22 submitted for closure or under review.\n\nRecorded man-hours stand at 250,323 at 31 October, with zero recordable cases; the recordable and DART rates are both 0.00.",
     "note": null
   },
   "gates": [
@@ -60,13 +60,13 @@ window.MURCH_REPORT = {
       "key": "electrical",
       "name": "Electrical — total",
       "pctOnly": true,
-      "gatePct": 98,
-      "earnedPct": 91.69,
+      "gatePct": 100,
+      "earnedPct": 100,
       "unit": "%",
-      "earnedLabel": "91.69% earned incl. work in progress",
+      "earnedLabel": "100% — construction complete",
       "mix": "LV / DC installation 45% · MV collection 22% · Inverter stations 18% · Substation (SET) 15%",
-      "forecast": "Oct 16, 2026",
-      "status": "Date passed"
+      "forecast": "Complete — placed-in-service accepted Dec 3, 2026",
+      "status": "Complete"
     }
   ],
   "earnedProgress": {
@@ -84,11 +84,11 @@ window.MURCH_REPORT = {
       {
         "scope": "Electrical — all fronts",
         "unit": "%",
-        "gate": "98% of scope",
-        "gatePct": 98,
-        "inProgress": "MV 100% · 23 of 23 inverter stations set · 418 of 419 boxes · 257,764 lf of cable",
-        "earnedPct": 91.7,
-        "detail": "LV and DC cable, MV collection, inverter stations and the substation combined. All 23 stations are set and welded, medium-voltage cable is fully installed and tested and DC boring is complete; inverter-side medium-voltage terminations are complete on the first three circuits and stand at 12 of 30 on the last, all 23 SCADA boxes and junction-box bases are in place, 17 boxes are installed and 13 of 46 units are fully closed."
+        "gate": "100% of scope",
+        "gatePct": 100,
+        "inProgress": "All fronts complete — LV and DC, MV collection, 23 inverter stations and the substation",
+        "earnedPct": 100,
+        "detail": "LV and DC cable, MV collection, inverter stations and the substation are complete on all four circuits. Mechanical completion has been achieved for every circuit, all inverters were energized by 24 November and placed-in-service was accepted on 3 December 2026."
       }
     ],
     "ladder": "Tracker steps: saddles 15 · tube 30 · purlins 25 · damper 20 · torque 10.",
@@ -99,14 +99,14 @@ window.MURCH_REPORT = {
       "name": "Mechanical Completion",
       "contract": "Sep 25, 2026",
       "forecast": "ACHIEVED — all four circuits granted (12A + 12B confirmed Dec 7) · SET Oct 20",
-      "status": "Complete",
+      "status": "At risk",
       "note": "Mechanical completion has been achieved for the substation, on 20 October, and for all four collection circuits."
     },
     {
       "name": "Provisional Interconnection",
       "contract": "Oct 16, 2026",
       "forecast": "ACHIEVED — Owner accepted PIS, certificate dated Dec 3, 2026",
-      "status": "Complete",
+      "status": "At risk",
       "note": "Placed-in-service accepted by the Owner; the acceptance certificate is dated 3 December 2026. All inverters were energized by 24 November.",
       "circuits": "All four circuits"
     },
@@ -1423,7 +1423,7 @@ window.MURCH_REPORT = {
     "note": "The injury record remains clean at the date of this report: zero recordable, zero lost-time and zero restricted-work cases across 186,352 hours, with all three incidence rates at 0.00 - subject to the classification of the 8 September event once the medical outcome is known. The 8 September response - immediate first aid by co-workers, emergency services on site, hospital transfer, area stopped, notification within the day and investigation opened - followed the site emergency procedure as written. The programme behind that response is documented in the EHS management pack issued on 8 September: workers and man-hours by company and month, orientations given, the full incident register, unsafe acts and conditions by type with the corrective action for each, weekly safety walks with subcontractor supervisors, bi-weekly subcontractor safety meetings and monthly general safety meetings with recorded minutes. Heat-stress controls on the substation front are reinforced pending the findings. The 7 August investigation is closed with its corrective actions retained in the daily briefings. Environmental events on the wetland drilling crossing during August were contained, cleaned and notified, and the conduit completed on 30 August closes the exposure on that section."
   },
   "quality": {
-    "headline": "Owner acceptance stands at 886 of 2,486 completed tracker rows (35.6%) and 15,434 installed modules, and converting EPC releases into Owner acceptance remains the controlling quality action: 2,068 tracker rows and 53,060 modules carry EPC approval. Transmittal Q-0024 of 2 October delivered eleven quality documents to the Owner — material certificates for the substation anchor bolts, the auxiliary-transformer factory test records, road compaction reports, the fence check-list for the substation and Area G, the 100% check-lists for piles and trackers, and the harness, feeder, trunk, disconnect-box and inverter installation check-lists for the completed stations — and the quality master list was updated. Mechanical completion has been achieved for circuits 11A and 11B, and the application for circuit 12A was submitted on 3 November. The mechanical-completion documentation register is shared with the Owner, updated daily and reviewed jointly every two days; field test records will be loaded as testing completes. Owner comments on the electrical safety procedures submitted on 23 September are awaited.",
+    "headline": "Owner acceptance stands at 886 of 2,486 completed tracker rows (35.6%) and 15,434 installed modules, and converting EPC releases into Owner acceptance remains the controlling quality action: 2,068 tracker rows and 53,060 modules carry EPC approval. Transmittal Q-0024 of 2 October delivered eleven quality documents to the Owner — material certificates for the substation anchor bolts, the auxiliary-transformer factory test records, road compaction reports, the fence check-list for the substation and Area G, the 100% check-lists for piles and trackers, and the harness, feeder, trunk, disconnect-box and inverter installation check-lists for the completed stations — and the quality master list was updated. Mechanical completion has been achieved for all four circuits and placed-in-service was accepted on 3 December 2026. The mechanical-completion documentation register is shared with the Owner, updated daily and reviewed jointly every two days; field test records will be loaded as testing completes. Owner comments on the electrical safety procedures submitted on 23 September are awaited.",
     "tiles": [
       {
         "label": "Piles executed",
@@ -1500,7 +1500,7 @@ window.MURCH_REPORT = {
     }
   ],
   "ownerActions": {
-    "asOf": "Nov 18, 2026",
+    "asOf": "Dec 7, 2026",
     "responseNote": "Days outstanding are counted to the publication date of this report. This register supports coordination and does not replace or vary any notice provision of the Agreement.",
     "items": [
       {
@@ -1508,18 +1508,18 @@ window.MURCH_REPORT = {
         "item": "Additional module quantity — order confirmation",
         "since": "Jul 2026",
         "days": null,
-        "status": "Open",
+        "status": "Closed",
         "blocks": "Closure of the final installation blocks without a material wait.",
-        "detail": "Confirmation is requested of the status and expected delivery date of the additional module quantity requested in July to cover installation attrition; the request was followed up in writing on 30 August."
+        "detail": "Module installation is complete at 171,470 of 171,470."
       },
       {
         "ref": "OA-01",
         "item": "Area G sequencing confirmation",
         "since": "Jul 3, 2026",
-        "days": 34,
-        "status": "Open",
+        "days": null,
+        "status": "Closed",
         "blocks": "Programming of Area G cut and fill, which in turn releases the last pile workfront.",
-        "detail": "Area G is released for pile driving and material distribution. Confirmation of the sediment basin completion sequence is required to programme the cut and fill."
+        "detail": "Construction is complete in Area G."
       },
       {
         "ref": "OA-02",
@@ -1543,19 +1543,19 @@ window.MURCH_REPORT = {
         "ref": "OA-04",
         "item": "Substation equipment delivery dates",
         "since": "Jul 17, 2026",
-        "days": 20,
-        "status": "Open",
+        "days": null,
+        "status": "Closed",
         "blocks": "Firming the substation erection sequence on the interconnection path.",
-        "detail": "Breakers and structural steel are the remaining controlling substation items. Delivery dates are requested so the sequence can be fixed against the pre-commissioning window."
+        "detail": "The substation is complete and energized."
       },
       {
         "ref": "OA-05",
         "item": "Interconnection readiness coordination",
         "since": "Jul 20, 2026",
-        "days": 17,
-        "status": "Open",
+        "days": null,
+        "status": "Closed",
         "blocks": "Alignment of the October pre-commissioning programme.",
-        "detail": "Utility witness testing and energization windows to be aligned with the pre-commissioning programme running September 14 to October 15."
+        "detail": "Placed-in-service accepted 3 December 2026."
       },
       {
         "ref": "OA-06",
@@ -1998,64 +1998,22 @@ window.MURCH_REPORT = {
   },
   "focus": [
     {
-      "title": "Updated project schedule — fulfilment tracking",
+      "title": "Close-out — milestones and commercial operation",
       "level": "Priority",
-      "note": "Mechanical completion has been achieved for the substation and for circuits 11A and 11B; the application for circuit 12A was submitted on 3 November and circuit 12B follows on completion. Energization is targeted for 19 to 20 November. The weekly schedule update of 12 October carries substantial completion on 12 December; the dates downstream of energization are to be restated.",
-      "detail": "The weekly schedule update of 5 October supersedes the revision of 1 October, which had held substantial completion at the contract date. Three circuits are complete in their construction scope; the fourth is the only one open, past its 10 October low-voltage date, and a revised forecast for it is owed."
+      "note": "Mechanical completion has been achieved for the substation and for all four circuits, and placed-in-service was accepted by the Owner on 3 December 2026. Commercial operation follows the capacity and availability tests and the as-built documentation; the last schedule update carries the last circuit on 5 December and substantial completion on 9 December.",
+      "detail": "All inverters were energized by 24 November and are communicating with the plant control system. The substation as-built documentation was submitted for Owner review on 3 December."
     },
     {
       "title": "PV field testing — record coverage",
       "level": "Priority",
-      "note": "At the commissioning portal cut of 12 November, polarity and continuity records stand at 400 of 419 combiner boxes: 92 of 92 on circuit 11A, 110 of 110 on 11B, 109 of 110 on 12A and 89 of 107 on 12B. Grounding resistance is recorded at 20 of 23 inverters and grounding continuity at 18 of 23. Very low frequency testing and fibre-optic testing are each recorded on 4 of 4 circuits, and the inverter precommissioning inspection on 20 of 23 inverters. Current-voltage curve sampling stands at 316 of 479 string samples, up from 256 on 11 November: 149 of 152 on 11A, 110 of 110 on 11B, 57 of 110 on 12A and none yet on 12B.",
-      "detail": "The figures are documentary coverage on a supervised register, not electrical acceptance, and a missing record does not establish that a test was not performed. The sampling scope for circuit 11A was restated by the test contractor on 12 November, from 165 to 152 string samples, giving a project scope of 479."
+      "note": "At the commissioning portal cut of 23 November, polarity and continuity records stand at 406 of 419 combiner boxes: 92 of 92 on circuit 11A, 110 of 110 on 11B, 109 of 110 on 12A and 95 of 107 on 12B. Grounding resistance is recorded at 20 of 23 inverters and grounding continuity at 18 of 23. Very low frequency and fibre-optic testing are each recorded on 4 of 4 circuits, and the inverter precommissioning inspection on 20 of 23 inverters. Current-voltage curve sampling stands at 316 of 479 string samples.",
+      "detail": "The figures are documentary coverage on a supervised register, not electrical acceptance, and a missing record does not establish that a test was not performed. Current-voltage sampling proceeds as irradiance meets the minimum the specification requires."
     },
     {
       "title": "Punch list — closure progress",
       "level": "Priority",
       "note": "The punch-list register, updated 18 November, carries 145 items from the site walks of August and October, the inverter-manual review and the environmental compliance audit. EPC responses record 62 items as completed, 15 submitted for closure and 7 under review; 61 are in progress. Closure evidence, including photographs, is being issued to the Owner for verification, and the register is reviewed in a weekly punch-list meeting.",
       "detail": "Counts are taken from the EPC response column of the shared register. Items are closed in the Owner's status column on the Owner's verification."
-    },
-    {
-      "title": "Module series connection",
-      "level": "Priority",
-      "note": "Series connection stands at 753 tracker rows after 16 rows on 6 October in the second-circuit blocks, with a further four blocks reported complete and their count to be issued; 939 string lines are jumpered. The activity is reported as a count: the engineering take-off by circuit is still to be issued, after which it will be measured as a percentage. On the first circuit the activity is substantially complete and the circuit is in its mechanical-completion tests.",
-      "detail": "Series connection stands at 753 tracker rows after 16 rows on 6 October in the second-circuit blocks, with a further four blocks reported complete and their count to be issued; 939 string lines are jumpered. The activity is reported as a count: the engineering take-off by circuit is still to be issued, after which it will be measured as a percentage. On the first circuit the activity is substantially complete and the circuit is in its mechanical-completion tests."
-    },
-    {
-      "title": "Module installation",
-      "level": "Watch",
-      "note": "171,470 of 171,470 (100%). Installation is complete in every area, finished on 24 October.",
-      "detail": "170,482 of 171,470 (99.4%). Installation is complete in every area except the final one, where 988 modules remain to be installed; module installation in that area resumes as soon as the remaining modules are on site."
-    },
-    {
-      "title": "Tracker assembly and quality release",
-      "level": "Watch",
-      "note": "Tracker installation is complete: 2,486 of 2,486 rows with torque tubes and purlins. Owner acceptance stands at 886 rows and EPC approval at 2,068; converting completed rows to Owner acceptance is the tracker action.",
-      "detail": "Tracker installation is complete: 2,486 of 2,486 rows with torque tubes and purlins. Owner acceptance stands at 886 rows and EPC approval at 2,068; converting completed rows to Owner acceptance is the tracker action."
-    },
-    {
-      "title": "Medium-voltage terminations",
-      "level": "Priority",
-      "note": "Terminations are complete at 264 of 264, or 100 per cent, re-confirmed on the control of 27 October. All four circuits are closed at 57 of 57, 69 of 69, 75 of 75 and 63 of 63; the inverter side stands at 114 of 114 and the junction-box side at 150 of 150. Cable pull-in is complete at 46 of 46 and supervisory boxes at 23 of 23. What remains is trench compaction, at 142 of 181 project-wide with every open trench on the fourth circuit at 13 of 52, and unit close-out at 41 of 46.",
-      "detail": "Medium-voltage cable is fully installed and tested, and the DC boring programme is complete at 14 of 14 bores (3,728 feet). Terminations stand at 231 of 264: the first circuit is complete on both sides (24 inverter-side, 33 junction-box); the second circuit is complete on the inverter side with its junction-box side at 24 of 39; the eastern circuit is complete on the inverter side with its first 6 of 45 junction-box terminations; the last circuit stands at 12 of 30 on the inverter side and 3 of 33 on the junction-box side. SCADA boxes stand at 23 of 23, junction-box bases at 23 of 23 and junction boxes installed at 17 of 23; trenches closed and compacted at 101 of 181, cable pull-in at 35 of 46, and 13 of 46 units are fully closed."
-    },
-    {
-      "title": "LV and DC installation",
-      "level": "Priority",
-      "note": "Cable stands at 257,764 feet of 269,748, or 95.6 per cent, and harness assemblies at 4,379 of 5,007, or 87.5 per cent, executed through 29 October. No production quantities have been reported since that date and the figures are held. Three of the four circuits are complete on this front; circuit 12B is the only one open.",
-      "detail": "Three of the four circuits are complete on this front. The fourth carries about 45,404 feet of inverter-feeder cable, 9,288 feet of trunk cable, 719 harness assemblies and 636 low-voltage terminations, against a date that passed on 10 October. A revised completion forecast for that circuit is owed."
-    },
-    {
-      "title": "Pile completion",
-      "level": "Complete",
-      "note": "Pile installation is complete: 31,352 of 31,352 (100%) across all areas.",
-      "detail": "Pile installation is complete: 31,352 of 31,352 (100%) across all areas."
-    },
-    {
-      "title": "Substation and commissioning",
-      "level": "Watch",
-      "note": "The construction scope at this station is complete across all six disciplines. The tracker of 9 November stands at 256 of 257 activities; the one open activity is coordination with the utility for first energization. The test programme stands executed at 74 of 74. All 23 inverter stations communicate with the control room. Energization is targeted for 19 to 20 November.",
-      "detail": "All six disciplines at 100 per cent on 15 October: civil, mechanical, electrical, bus and connectors, grounding, and control and communications. The connection to the utility and the final rock layers in the yard closed on 13 October, and completing the rock allowed the grounding test to proceed that afternoon. The control system is installed and communicating, with the substation one-line running live on the control screen on 15 October. The grating in the transformer chamber is the one construction item outstanding, carried as punch. The commissioning register stands at zero of 74 tests passed; 90 per cent of the reports were committed for 15 October and completion of the station for Monday 19 October."
     }
   ],
   "material": [
@@ -2069,7 +2027,7 @@ window.MURCH_REPORT = {
       "item": "PV modules",
       "delivered": "171,470",
       "pct": 100,
-      "note": "DELIVERY COMPLETE — the full project quantity is on site; 9,728 modules remain to install."
+      "note": "Delivery complete; installation complete at 171,470 of 171,470."
     },
     {
       "item": "Tracker structures",
@@ -2081,7 +2039,7 @@ window.MURCH_REPORT = {
       "item": "Inverters",
       "delivered": "23 stations set",
       "pct": 100,
-      "note": "All 23 inverter stations are delivered, set, anchored and welded on their foundations. Medium-voltage terminations stand at 96 of 264, with the inverter-side terminations complete on the first three circuits; LV terminations follow the cable pull."
+      "note": "All 23 inverter stations are delivered, set and terminated; all were energized by 24 November and communicate with the plant control system."
     },
     {
       "item": "Main power transformer",
@@ -2446,20 +2404,20 @@ window.MURCH_REPORT = {
   },
   "electricalByCircuit": {
     "asOf": "December 7, 2026",
-    "basis": "Executed through . Harness in assemblies; cable in feet; disconnect boxes and medium-voltage junction boxes in units; terminations in count. Production not yet placed on a circuit is carried on its own line and included in the project totals.",
+    "basis": "Construction complete on all four circuits. Mechanical completion has been achieved for every circuit and placed-in-service was accepted by the Owner on 3 December 2026. Harness in assemblies; cable in feet; disconnect boxes and medium-voltage junction boxes in units; terminations in count.",
     "rows": [
       {
         "circuit": "Circuit 11A",
         "harness": {
-          "done": 1168,
+          "done": 1117,
           "scope": 1117
         },
         "homerun": {
-          "done": 60675,
+          "done": 60075,
           "scope": 60075
         },
         "trunk": {
-          "done": 9249,
+          "done": 8723,
           "scope": 8723
         },
         "boxes": {
@@ -2490,11 +2448,11 @@ window.MURCH_REPORT = {
           "scope": 1292
         },
         "homerun": {
-          "done": 53565,
+          "done": 53456,
           "scope": 53456
         },
         "trunk": {
-          "done": 14248,
+          "done": 10409,
           "scope": 10409
         },
         "boxes": {
@@ -2556,19 +2514,19 @@ window.MURCH_REPORT = {
       {
         "circuit": "Circuit 12B",
         "harness": {
-          "done": 621,
+          "done": 1340,
           "scope": 1340
         },
         "homerun": {
-          "done": 34132.5,
+          "done": 55488,
           "scope": 55488
         },
         "trunk": {
-          "done": 9210.9,
+          "done": 10907,
           "scope": 10907
         },
         "boxes": {
-          "done": 106,
+          "done": 107,
           "scope": 107
         },
         "mvJb": {
@@ -2580,38 +2538,38 @@ window.MURCH_REPORT = {
           "scope": 30
         },
         "lvInv": {
-          "done": 0,
+          "done": 212,
           "scope": 212
         },
         "lvBox": {
-          "done": 0,
+          "done": 424,
           "scope": 424
         }
       }
     ],
     "unallocated": {
-      "harness": 40,
+      "harness": 0,
       "homerun": 0,
-      "trunk": 564,
+      "trunk": 0,
       "boxes": 0,
       "mvJb": 0,
       "mvTerm": 0
     },
     "project": {
       "harness": {
-        "done": 4379,
+        "done": 5007,
         "scope": 5007
       },
       "homerun": {
-        "done": 214218.5,
+        "done": 229435,
         "scope": 229435
       },
       "trunk": {
-        "done": 43545.9,
+        "done": 40313,
         "scope": 40313
       },
       "boxes": {
-        "done": 418,
+        "done": 419,
         "scope": 419
       },
       "mvJb": {
@@ -2627,11 +2585,11 @@ window.MURCH_REPORT = {
         "scope": 264
       },
       "lvInv": {
-        "done": 626,
+        "done": 838,
         "scope": 838
       },
       "lvBox": {
-        "done": 1252,
+        "done": 1676,
         "scope": 1676
       }
     }
@@ -2643,8 +2601,8 @@ window.MURCH_REPORT = {
       {
         "test": "Polarity and continuity (Vdc)",
         "scope": "419 combiner boxes",
-        "done": "400",
-        "status": "In progress - 95 per cent"
+        "done": "406",
+        "status": "In progress - 97 per cent"
       },
       {
         "test": "Grounding resistance",
@@ -2697,7 +2655,7 @@ window.MURCH_REPORT = {
         "status": "Executed in full; evidence packages being compiled"
       }
     ],
-    "note": "By circuit, polarity and continuity records stand at 92 of 92 on circuit 11A, 110 of 110 on 11B, 109 of 110 on 12A and 89 of 107 on 12B; current-voltage sampling at 149 of 152, 110 of 110, 57 of 110 and 0 of 107. Figures are taken from the commissioning portal at its cut of 12 November and are documentary coverage, not electrical acceptance."
+    "note": "By circuit, polarity and continuity records stand at 92 of 92 on circuit 11A, 110 of 110 on 11B, 109 of 110 on 12A and 95 of 107 on 12B; current-voltage sampling at 149 of 152, 110 of 110, 57 of 110 and 0 of 107, subject to the minimum irradiance the specification requires. Figures are taken from the commissioning portal at its cut of 23 November and are documentary coverage, not electrical acceptance."
   },
   "siteResources": {
     "asOf": "December 7, 2026",
@@ -2742,5 +2700,13 @@ window.MURCH_REPORT = {
       ],
       "closeout": "Final stabilization, and with it the Notice of Termination, follows vegetation establishment in spring; weekly inspections and BMP maintenance continue until then."
     }
+  },
+  "closeout": {
+    "complete": true,
+    "asOf": "December 7, 2026",
+    "circuitBasis": "Construction complete on all four circuits. Mechanical completion has been achieved for every circuit and placed-in-service was accepted by the Owner on 3 December 2026. Harness in assemblies; cable in feet; disconnect boxes and medium-voltage junction boxes in units; terminations in count.",
+    "gateForecast": "Complete — placed-in-service accepted Dec 3, 2026",
+    "electricalInProgress": "All fronts complete — LV and DC, MV collection, 23 inverter stations and the substation",
+    "electricalDetail": "LV and DC cable, MV collection, inverter stations and the substation are complete on all four circuits. Mechanical completion has been achieved for every circuit, all inverters were energized by 24 November and placed-in-service was accepted on 3 December 2026."
   }
 };

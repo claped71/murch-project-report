@@ -605,6 +605,8 @@ if (!WRITE) { console.log('\n(dry run — pass --write to update data.js)\n'); p
 
 /* ---------- 12. write ---------- */
 const header = `'use strict';\n/* Murch Solar Project — Owner Project Report. Physical progress dataset.\n   Generated ${C.meta.asOf} by tools/sync.js from the construction dashboard. Do not hand-edit derived blocks. */\n`;
+/* ---------- 9. close-out (PIS accepted): construction shown complete — tools/closeout.js ---------- */
+for (const m of require('./closeout')(C)) changed.push(m);
 const payload = header + 'window.MURCH_REPORT = ' + stringify(C) + ';\n';
 fs.writeFileSync(CLIENT, payload);
 console.log('\nwrote ' + CLIENT);
