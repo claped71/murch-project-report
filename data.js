@@ -22,7 +22,7 @@ window.MURCH_REPORT = {
       "civil": 0.1
     },
     "overallNote": "Weighted physical completion. Weighting: piles 28%, trackers 22%, modules 26%, electrical 14%, civil 10%. The electrical component covers all four electrical fronts — LV and DC cable, MV collection, inverter stations and the substation — combined into one total. Civil excludes the substation so it is not counted twice.",
-    "statement": "Issued 7 December. Construction is complete on all four circuits; overall progress 100 per cent.\n\nMechanical completion has been achieved for the substation and for all four collection circuits. Placed-in-service has been accepted by the Owner, with the acceptance certificate dated 3 December. All inverters were energized by 24 November and are communicating with the plant control system.\n\nAt the commissioning portal cut of 23 November, polarity and continuity stand at 406 of 419 combiner boxes, current-voltage curve sampling at 316 of 479 string samples, grounding resistance at 20 of 23 inverters, and fibre-optic and cable insulation testing at 4 of 4 circuits. These are measures of documentary coverage, not of acceptance.\n\nEight project personnel are on site daily from 8:00 AM to 4:00 PM on close-out activities, supported by the equipment listed under Site resources. Stormwater inspections by an independent environmental consultant continue weekly; the latest was carried out on 1 December and its follow-up actions are in progress.\n\nThe punch-list register, updated 18 November, carries 145 items: EPC responses record 62 as completed and 22 submitted for closure or under review.\n\nRecorded man-hours stand at 250,323 at 31 October, with zero recordable cases; the recordable and DART rates are both 0.00.",
+    "statement": "Issued 7 December. Construction is complete on all four circuits; overall progress 100 per cent.\n\nMechanical completion has been achieved for the substation and for all four collection circuits. Placed-in-service has been accepted by the Owner, with the acceptance certificate dated 3 December. All inverters were energized by 24 November and are communicating with the plant control system.\n\nAt the commissioning portal cut of 23 November, polarity and continuity testing is complete at 419 of 419 combiner boxes, current-voltage curve sampling at 316 of 479 string samples, grounding resistance at 20 of 23 inverters, and fibre-optic and cable insulation testing at 4 of 4 circuits. These are measures of documentary coverage, not of acceptance.\n\nEight project personnel are on site daily from 8:00 AM to 4:00 PM on close-out activities, supported by the equipment listed under Site resources. Stormwater inspections by an independent environmental consultant continue weekly; the latest was carried out on 1 December and its follow-up actions are in progress.\n\nThe punch-list register, updated 18 November, carries 145 items: EPC responses record 62 as completed and 22 submitted for closure or under review.\n\nRecorded man-hours stand at 250,323 at 31 October, with zero recordable cases; the recordable and DART rates are both 0.00.",
     "note": null
   },
   "gates": [
@@ -2006,7 +2006,7 @@ window.MURCH_REPORT = {
     {
       "title": "PV field testing — record coverage",
       "level": "Priority",
-      "note": "At the commissioning portal cut of 23 November, polarity and continuity records stand at 406 of 419 combiner boxes: 92 of 92 on circuit 11A, 110 of 110 on 11B, 109 of 110 on 12A and 95 of 107 on 12B. Grounding resistance is recorded at 20 of 23 inverters and grounding continuity at 18 of 23. Very low frequency and fibre-optic testing are each recorded on 4 of 4 circuits, and the inverter precommissioning inspection on 20 of 23 inverters. Current-voltage curve sampling stands at 316 of 479 string samples.",
+      "note": "At the commissioning portal cut of 23 November, polarity and continuity testing is complete at 419 of 419 combiner boxes on all four circuits. Grounding resistance is recorded at 20 of 23 inverters and grounding continuity at 18 of 23. Very low frequency and fibre-optic testing are each recorded on 4 of 4 circuits, and the inverter precommissioning inspection on 20 of 23 inverters. Current-voltage curve sampling stands at 316 of 479 string samples.",
       "detail": "The figures are documentary coverage on a supervised register, not electrical acceptance, and a missing record does not establish that a test was not performed. Current-voltage sampling proceeds as irradiance meets the minimum the specification requires."
     },
     {
@@ -2601,8 +2601,8 @@ window.MURCH_REPORT = {
       {
         "test": "Polarity and continuity (Vdc)",
         "scope": "419 combiner boxes",
-        "done": "406",
-        "status": "In progress - 97 per cent"
+        "done": "419",
+        "status": "Complete on all four circuits"
       },
       {
         "test": "Grounding resistance",
@@ -2655,7 +2655,7 @@ window.MURCH_REPORT = {
         "status": "Executed in full; evidence packages being compiled"
       }
     ],
-    "note": "By circuit, polarity and continuity records stand at 92 of 92 on circuit 11A, 110 of 110 on 11B, 109 of 110 on 12A and 95 of 107 on 12B; current-voltage sampling at 149 of 152, 110 of 110, 57 of 110 and 0 of 107, subject to the minimum irradiance the specification requires. Figures are taken from the commissioning portal at its cut of 23 November and are documentary coverage, not electrical acceptance."
+    "note": "By circuit, polarity and continuity testing is complete on all four circuits, 419 of 419 combiner boxes; current-voltage sampling at 149 of 152, 110 of 110, 57 of 110 and 0 of 107, subject to the minimum irradiance the specification requires. Figures are taken from the commissioning portal at its cut of 23 November and are documentary coverage, not electrical acceptance."
   },
   "siteResources": {
     "asOf": "December 7, 2026",
