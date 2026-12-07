@@ -1,13 +1,13 @@
 'use strict';
 /* Murch Solar Project — Owner Project Report. Physical progress dataset.
-   Generated November 9, 2026 by tools/sync.js from the construction dashboard. Do not hand-edit derived blocks. */
+   Generated December 7, 2026 by tools/sync.js from the construction dashboard. Do not hand-edit derived blocks. */
 window.MURCH_REPORT = {
   "meta": {
     "project": "Murch Solar Project",
     "location": "Lawrence, Van Buren County, Michigan",
     "capacityNote": "Utility-scale photovoltaic generating facility",
     "phase": "Construction — Electrical installation and mechanical close-out",
-    "asOf": "November 9, 2026",
+    "asOf": "December 7, 2026",
     "reportNo": "Construction Progress Report",
     "preparedBy": "GreenSol",
     "client": "Heelstone Renewable Energy"
@@ -22,7 +22,7 @@ window.MURCH_REPORT = {
       "civil": 0.1
     },
     "overallNote": "Weighted physical completion. Weighting: piles 28%, trackers 22%, modules 26%, electrical 14%, civil 10%. The electrical component covers all four electrical fronts — LV and DC cable, MV collection, inverter stations and the substation — combined into one total. Civil excludes the substation so it is not counted twice.",
-    "statement": "Issued 18 November. Overall progress 99.7 per cent. Cable 257,764 feet of 269,748, or 95.6 per cent, executed through 29 October; no further production quantities have been reported since that date and the figures are held.\n\nMechanical completion has been achieved for the substation and for circuits 11A and 11B. The application for circuit 12A was submitted on 3 November. Circuit 12B is the only circuit open in construction; its application follows on completion, ahead of the plant-wide application.\n\nThe final electrical inspection of circuits 11A and 11B was approved on 11 November; the final inspection of 12A and 12B is scheduled for 19 November.\n\nThe substation stands at 256 of 257 activities; the one open activity is coordination with the utility for first energization. Substation backfeed is targeted for 19 November, and the protection load test with the utility is scheduled for 24 November.\n\nAt the commissioning portal cut of 12 November, current-voltage curve sampling stands at 316 of 479 string samples, up from 256; fibre-optic testing is recorded on 4 of 4 circuits, grounding resistance on 20 of 23 inverters, and polarity and continuity on 400 of 419 combiner boxes. These are measures of documentary coverage, not of acceptance.\n\nThe punch-list register, updated 18 November, carries 145 items: EPC responses record 62 as completed and 22 submitted for closure or under review, with closure evidence being issued for verification.\n\nRecorded man-hours stand at 250,323 at 31 October, with zero recordable cases; the recordable and DART rates are both 0.00.",
+    "statement": "Issued 7 December. Overall progress 99.7 per cent.\n\nMechanical completion has been achieved for the substation and for all four collection circuits. Placed-in-service has been accepted by the Owner, with the acceptance certificate dated 3 December. All inverters were energized by 24 November and are communicating with the plant control system.\n\nAt the commissioning portal cut of 23 November, polarity and continuity stand at 406 of 419 combiner boxes, current-voltage curve sampling at 316 of 479 string samples, grounding resistance at 20 of 23 inverters, and fibre-optic and cable insulation testing at 4 of 4 circuits. These are measures of documentary coverage, not of acceptance.\n\nEight project personnel are on site daily from 8:00 AM to 4:00 PM on close-out activities, supported by the equipment listed under Site resources. Stormwater inspections by an independent environmental consultant continue weekly; the latest was carried out on 1 December and its follow-up actions are in progress.\n\nThe punch-list register, updated 18 November, carries 145 items: EPC responses record 62 as completed and 22 submitted for closure or under review.\n\nRecorded man-hours stand at 250,323 at 31 October, with zero recordable cases; the recordable and DART rates are both 0.00.",
     "note": null
   },
   "gates": [
@@ -70,7 +70,7 @@ window.MURCH_REPORT = {
     }
   ],
   "earnedProgress": {
-    "asOf": "November 9, 2026",
+    "asOf": "December 7, 2026",
     "scopes": [
       {
         "scope": "Tracker rows",
@@ -98,24 +98,24 @@ window.MURCH_REPORT = {
     {
       "name": "Mechanical Completion",
       "contract": "Sep 25, 2026",
-      "forecast": "Circuits 11A and 11B achieved · 12A submitted Nov 3 · 12B to follow · SET achieved Oct 20",
-      "status": "At risk",
-      "note": "Contract date not achievable. Mechanical completion has been achieved for the substation, on 20 October, and for circuits 11A and 11B. The application for circuit 12A was submitted on 3 November; circuit 12B follows on completion."
+      "forecast": "ACHIEVED — all four circuits granted (12A + 12B confirmed Dec 7) · SET Oct 20",
+      "status": "Complete",
+      "note": "Mechanical completion has been achieved for the substation, on 20 October, and for all four collection circuits."
     },
     {
       "name": "Provisional Interconnection",
       "contract": "Oct 16, 2026",
-      "forecast": "Energization targeted Nov 19 – 20",
-      "status": "At risk",
-      "note": "Substation backfeed is targeted for 19 November, subject to utility coordination for first energization; energization of the collection circuits and placed-in-service follow by circuit.",
-      "circuits": "All four circuits Nov 18"
+      "forecast": "ACHIEVED — Owner accepted PIS, certificate dated Dec 3, 2026",
+      "status": "Complete",
+      "note": "Placed-in-service accepted by the Owner; the acceptance certificate is dated 3 December 2026. All inverters were energized by 24 November.",
+      "circuits": "All four circuits"
     },
     {
       "name": "Commercial Operation Date",
       "contract": "Nov 9, 2026",
       "forecast": "Dec 5, 2026 (last circuit)",
       "status": "At risk",
-      "note": "Follows placed-in-service by circuit after the capacity and availability tests. On the weekly schedule update of 12 October the last circuit is carried on 5 December.",
+      "note": "Follows the capacity and availability tests and the as-built documentation. The last schedule update carries the last circuit on 5 December.",
       "circuits": "11A Dec 2 · 11B Dec 3 · 12A Dec 4 · 12B Dec 5"
     },
     {
@@ -123,7 +123,7 @@ window.MURCH_REPORT = {
       "contract": "Nov 30, 2026",
       "forecast": "Dec 9, 2026 (last circuit) — 9 d past contract",
       "status": "At risk",
-      "note": "On the weekly schedule update of 12 October, substantial completion of the last circuit falls on 12 December, twelve calendar days past the contract date, and is to be restated once the dates downstream of ready-to-energize are reissued.",
+      "note": "The last schedule update carries substantial completion of the last circuit on 9 December.",
       "circuits": "11A Dec 7 · 11B Dec 8 · 12A Dec 8 · 12B Dec 9"
     }
   ],
@@ -1481,24 +1481,21 @@ window.MURCH_REPORT = {
   "weatherNote": "Days on which weather or air quality reduced or stopped production. Scheduled non-working days are not listed.",
   "lookahead": [
     {
-      "period": "Nov 18 - Nov 20",
+      "period": "Dec 7 - Dec 11",
       "items": [
-        "Substation backfeed, targeted for 19 November, followed by hot commissioning.",
-        "Final electrical inspection of circuits 12A and 12B, scheduled for 19 November.",
-        "Supervisory control and data acquisition point verification and the grid-operator onboarding test.",
-        "Completion of the remaining stations on circuit 12B and its test records: polarity and continuity, grounding and precommissioning.",
-        "Owner review of the mechanical completion application for circuit 12A.",
-        "Issue of punch-list closure evidence for Owner verification; weekly punch-list review on 19 November.",
-        "Current-voltage curve sampling on circuits 12A and 12B, subject to the minimum irradiance the specification requires."
+        "Issue of the capacity and availability test procedure to the Owner.",
+        "Tracker control commissioning across the plant.",
+        "Follow-up actions from the 1 December stormwater inspection: street sweeping, silt-fence removal in stabilized areas, regrading in Area B and stabilization of the substation driveway.",
+        "Owner review of the substation as-built documentation, submitted 3 December.",
+        "Issue of punch-list closure evidence for Owner verification."
       ]
     },
     {
-      "period": "Nov 23 - Nov 27",
+      "period": "Dec 14 - Dec 18",
       "items": [
-        "Protection load test with the utility, scheduled for 24 November, with hot commissioning of the inverters beforehand.",
-        "Mechanical completion application for circuit 12B and the plant-wide application.",
-        "Energization of the collection circuits following substation backfeed.",
-        "Restatement of the dates downstream of energization."
+        "Weekly stormwater inspection and BMP maintenance.",
+        "PV plant as-built documentation.",
+        "Continued close-out: cable-reel collection, spare-parts inventory and site cleanup."
       ]
     }
   ],
@@ -2448,7 +2445,7 @@ window.MURCH_REPORT = {
     ]
   },
   "electricalByCircuit": {
-    "asOf": "November 9, 2026",
+    "asOf": "December 7, 2026",
     "basis": "Executed through . Harness in assemblies; cable in feet; disconnect boxes and medium-voltage junction boxes in units; terminations in count. Production not yet placed on a circuit is carried on its own line and included in the project totals.",
     "rows": [
       {
@@ -2701,5 +2698,49 @@ window.MURCH_REPORT = {
       }
     ],
     "note": "By circuit, polarity and continuity records stand at 92 of 92 on circuit 11A, 110 of 110 on 11B, 109 of 110 on 12A and 89 of 107 on 12B; current-voltage sampling at 149 of 152, 110 of 110, 57 of 110 and 0 of 107. Figures are taken from the commissioning portal at its cut of 12 November and are documentary coverage, not electrical acceptance."
+  },
+  "siteResources": {
+    "asOf": "December 7, 2026",
+    "headline": "Site resources as of December 7, 2026",
+    "tiles": [
+      {
+        "label": "Project personnel on site",
+        "value": "8",
+        "note": "Assigned to the project full time, on site daily from 8:00 AM to 4:00 PM."
+      },
+      {
+        "label": "Stormwater inspections",
+        "value": "Weekly",
+        "note": "Independent environmental consultant; latest inspection December 1, 2026."
+      }
+    ],
+    "activities": [
+      "Collection of low-voltage cable reels and removal of surplus cable",
+      "Spare-parts inventory for handover",
+      "Palletizing of non-installed modules for removal and recycling",
+      "Erosion and sediment control (BMP) maintenance",
+      "Street sweeping at the site access points",
+      "General site cleanup"
+    ],
+    "equipment": [
+      "2 generators",
+      "2 utility vehicles",
+      "1 telehandler with sweeper attachment",
+      "Site office, safety trailer and Owner site office",
+      "2 material trailers",
+      "3 restroom units"
+    ],
+    "swppp": {
+      "basis": "Soil erosion and sedimentation inspections of the PV plant and substation are carried out weekly by an independent environmental consultant. Each report is filed in the project document system and is available to the Owner on request.",
+      "dates": "Inspections since October: Oct 1, 6, 13, 22 and 29; Nov 5, 12, 19 and 24; Dec 1.",
+      "latest": [
+        "Sediment track-out at the 50th Ave access points: street sweeping continues.",
+        "Silt fence down in Areas A and C: both areas are stabilized; the fence is to be removed.",
+        "Minor gully erosion in Area B near the access road: to be regraded with erosion controls.",
+        "Substation driveway: stabilization to be completed.",
+        "Area F silt fence reported well maintained."
+      ],
+      "closeout": "Final stabilization, and with it the Notice of Termination, follows vegetation establishment in spring; weekly inspections and BMP maintenance continue until then."
+    }
   }
 };

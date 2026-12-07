@@ -341,6 +341,7 @@ footer{margin-top:44px;padding:24px 0 36px;border-top:1px solid var(--line);colo
   <a href="#civil">Civil &amp; Substation</a>
   <a href="#electrical">Electrical</a>
   <a href="#workforce">Workforce</a>
+  <a href="#site-resources">Site resources</a>
   <a href="#material">Material</a>
   <a href="#safety">Safety</a>
   <a href="#quality">Quality</a>
@@ -451,6 +452,28 @@ footer{margin-top:44px;padding:24px 0 36px;border-top:1px solid var(--line);colo
         <div class="legend"><span><i style="background:#2769a8"></i>Manhours worked</span></div>
         <div id="mhChart"></div>
       </div>
+    </div>
+  </section>
+
+  <section id="site-resources">
+    <div class="sechead">
+      <div class="kicker">Site resources</div>
+      <h2 id="srHead">Site resources and stormwater compliance</h2>
+    </div>
+    <div class="card" style="margin-bottom:14px">
+      <div class="tiles" id="srTiles"></div>
+    </div>
+    <div class="grid g2">
+      <div class="card"><h3>Current activities</h3><ul id="srAct" style="margin:6px 0 0 18px;padding:0"></ul></div>
+      <div class="card"><h3>Equipment on site</h3><ul id="srEq" style="margin:6px 0 0 18px;padding:0"></ul></div>
+    </div>
+    <div class="card" style="margin-top:14px">
+      <h3>Stormwater (SWPPP) inspections and reporting</h3>
+      <p id="srSwBasis"></p>
+      <p id="srSwDates"></p>
+      <h3 style="margin-top:10px">Latest inspection, December 1, 2026 &mdash; follow-up actions</h3>
+      <ul id="srSwLatest" style="margin:6px 0 0 18px;padding:0"></ul>
+      <p id="srSwClose" style="margin-top:8px"></p>
     </div>
   </section>
 
@@ -569,7 +592,7 @@ footer{margin-top:44px;padding:24px 0 36px;border-top:1px solid var(--line);colo
 </div>
 
 <div class="tt" id="tt"></div>
-<script src="data.js?v=abd3832d9f"></script>
+<script src="data.js?v=6112988e68"></script>
 <script>
 (function(){
   var D = window.MURCH_REPORT;
@@ -1179,6 +1202,21 @@ footer{margin-top:44px;padding:24px 0 36px;border-top:1px solid var(--line);colo
 
     document.getElementById('cqResp').textContent = Q.responseNote;
     document.getElementById('cqNote').textContent = Q.noticeNote;
+  })();
+
+  /* ---------- site resources ---------- */
+  (function(){
+    var R = D.siteResources; if(!R) return;
+    var li = function(id, arr){ var el = document.getElementById(id); if(el) el.innerHTML = (arr||[]).map(function(t){ return '<li>'+esc(t)+'</li>'; }).join(''); };
+    document.getElementById('srHead').textContent = R.headline;
+    tiles('srTiles', R.tiles);
+    li('srAct', R.activities); li('srEq', R.equipment);
+    if (R.swppp) {
+      document.getElementById('srSwBasis').textContent = R.swppp.basis;
+      document.getElementById('srSwDates').textContent = R.swppp.dates;
+      li('srSwLatest', R.swppp.latest);
+      document.getElementById('srSwClose').textContent = R.swppp.closeout;
+    }
   })();
 
   /* ---------- workforce ---------- */
