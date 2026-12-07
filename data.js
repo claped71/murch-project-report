@@ -99,14 +99,14 @@ window.MURCH_REPORT = {
       "name": "Mechanical Completion",
       "contract": "Sep 25, 2026",
       "forecast": "ACHIEVED — all four circuits granted (12A + 12B confirmed Dec 7) · SET Oct 20",
-      "status": "At risk",
+      "status": "Complete",
       "note": "Mechanical completion has been achieved for the substation, on 20 October, and for all four collection circuits."
     },
     {
       "name": "Provisional Interconnection",
       "contract": "Oct 16, 2026",
       "forecast": "ACHIEVED — Owner accepted PIS, certificate dated Dec 3, 2026",
-      "status": "At risk",
+      "status": "Complete",
       "note": "Placed-in-service accepted by the Owner; the acceptance certificate is dated 3 December 2026. All inverters were energized by 24 November.",
       "circuits": "All four circuits"
     },

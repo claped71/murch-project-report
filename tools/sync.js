@@ -204,7 +204,7 @@ for (const m of C.milestones) {
     note(review, `milestones."${m.name}".note — forecast moved, re-read the basis line`);
   }
   const lvl = String(src.status || '').toLowerCase();
-  m.status = lvl === 'high' ? 'On target' : (lvl === 'watch' ? 'Watch' : 'At risk');
+  m.status = lvl === 'complete' ? 'Complete' : (lvl === 'high' ? 'On target' : (lvl === 'watch' ? 'Watch' : 'At risk'));
 }
 
 /* ---------- 6. civil (company names dropped, labels made client-facing) ---------- */
